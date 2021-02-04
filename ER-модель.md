@@ -1,0 +1,1 @@
+![](https://github.com/wlod84/trofimov/blob/main/image.png)
