@@ -1,1 +1,1 @@
-![](https://github.com/wlod84/trofimov/blob/main/image.png)
+![](https://github.com/wlod84/trofimov/blob/main/311.jpg)
